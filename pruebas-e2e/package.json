@@ -1,0 +1,14 @@
+{
+  "name": "cuidarte-pruebas-e2e",
+  "version": "1.0.0",
+  "description": "Pruebas de sistema, accesibilidad y compatibilidad de Cuidarte+",
+  "scripts": {
+    "test": "playwright test",
+    "reporte": "playwright show-report"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.56.1"
+  },
+  "private": true
+}

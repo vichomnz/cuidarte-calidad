@@ -1,0 +1,29 @@
+
+Running 18 tests using 6 workers
+
+  ok  3 [tablet] › tests\sistema\login.spec.js:12:1 › La página de inicio de sesión carga correctamente (1.4s)
+[serious] color-contrast: Elements must meet minimum color contrast ratio thresholds (3 elementos) en /login
+  ok  6 [tablet] › tests\accesibilidad\accesibilidad.spec.js:6:3 › Accesibilidad WCAG en /login (2.2s)
+  ok  7 [tablet] › tests\sistema\login.spec.js:17:1 › Credenciales incorrectas no dan acceso (1.1s)
+  ok  9 [tablet] › tests\sistema\login.spec.js:22:1 › Una ruta protegida sin sesión redirige al login (534ms)
+[serious] color-contrast: Elements must meet minimum color contrast ratio thresholds (2 elementos) en /registro
+  ok  8 [tablet] › tests\accesibilidad\accesibilidad.spec.js:6:3 › Accesibilidad WCAG en /registro (1.2s)
+  ok 10 [tablet] › tests\sistema\login.spec.js:27:1 › Login válido de administrador entra al sistema (878ms)
+  ok  1 [computador] › tests\sistema\login.spec.js:12:1 › La página de inicio de sesión carga correctamente (3.4s)
+  ok  2 [celular] › tests\sistema\login.spec.js:12:1 › La página de inicio de sesión carga correctamente (3.5s)
+[serious] color-contrast: Elements must meet minimum color contrast ratio thresholds (3 elementos) en /login
+[serious] color-contrast: Elements must meet minimum color contrast ratio thresholds (3 elementos) en /login
+  ok  4 [computador] › tests\accesibilidad\accesibilidad.spec.js:6:3 › Accesibilidad WCAG en /login (3.7s)
+  ok  5 [celular] › tests\accesibilidad\accesibilidad.spec.js:6:3 › Accesibilidad WCAG en /login (3.9s)
+  ok 11 [computador] › tests\sistema\login.spec.js:17:1 › Credenciales incorrectas no dan acceso (599ms)
+  ok 12 [celular] › tests\sistema\login.spec.js:17:1 › Credenciales incorrectas no dan acceso (750ms)
+  ok 15 [computador] › tests\sistema\login.spec.js:22:1 › Una ruta protegida sin sesión redirige al login (525ms)
+[serious] color-contrast: Elements must meet minimum color contrast ratio thresholds (2 elementos) en /registro
+  ok 13 [computador] › tests\accesibilidad\accesibilidad.spec.js:6:3 › Accesibilidad WCAG en /registro (899ms)
+[serious] color-contrast: Elements must meet minimum color contrast ratio thresholds (2 elementos) en /registro
+  ok 14 [celular] › tests\accesibilidad\accesibilidad.spec.js:6:3 › Accesibilidad WCAG en /registro (870ms)
+  ok 16 [celular] › tests\sistema\login.spec.js:22:1 › Una ruta protegida sin sesión redirige al login (656ms)
+  ok 17 [computador] › tests\sistema\login.spec.js:27:1 › Login válido de administrador entra al sistema (529ms)
+  ok 18 [celular] › tests\sistema\login.spec.js:27:1 › Login válido de administrador entra al sistema (533ms)
+
+  18 passed (7.3s)
