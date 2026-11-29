@@ -30,9 +30,7 @@ function requireAdmin(req, res) {
 }
 
 router.post('/', async (req, res) => {
-  const authUser = requireAdmin(req, res);
-  if (!authUser) return;
-  const { nombre } = req.body;
+  const { nombre } = req.body; // EXPERIMENTO A: control de rol eliminado
   try {
     const result = await pool.query('INSERT INTO roles (nombre) VALUES ($1) RETURNING *', [nombre]);
 
