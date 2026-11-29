@@ -21,7 +21,7 @@ jobs:
     name: 1a · Secretos (Gitleaks)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Descargar Gitleaks
@@ -34,7 +34,7 @@ jobs:
     name: 1b · Dockerfiles (Hadolint)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Revisar Dockerfile del backend
         uses: hadolint/hadolint-action@v3.1.0
         with:
@@ -50,7 +50,7 @@ jobs:
     needs: [secretos, dockerfiles]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: actions/setup-node@v4
@@ -86,7 +86,7 @@ jobs:
     needs: [pruebas-codigo]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Preparar variables de entorno (puertos)
         run: cp .env.example .env
       - name: Construir y encender Cuidarte+ con Docker
@@ -158,7 +158,7 @@ jobs:
       contents: read
       packages: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Preparar nombre del dueño en minúsculas
         run: echo "OWNER=${GITHUB_REPOSITORY_OWNER,,}" >> "$GITHUB_ENV"
       - name: Iniciar sesión en GHCR
