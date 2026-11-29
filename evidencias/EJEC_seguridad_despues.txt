@@ -1,0 +1,21 @@
+OK  P-01     esp:200+token  obs:200+token  Login admin correcto
+OK  P-01b    esp:401        obs:401        Login contraseña incorrecta
+OK  P-01c    esp:400        obs:400        Login datos incompletos
+OK  SEG-19   esp:401        obs:401        SQL injection en login no autentica
+OK  SEG-01   esp:401        obs:401        Listar pacientes sin sesión
+OK  SEG-02   esp:401        obs:401        Crear rol sin sesión
+OK  SEG-03   esp:401        obs:401        Eliminar usuario sin sesión
+OK  SEG-04   esp:403        obs:403        Paciente crea usuario admin
+OK  SEG-05   esp:403        obs:403        Médico crea usuario admin
+OK  SEG-13   esp:403        obs:403        Paciente gestiona roles
+OK  SEG-14   esp:403        obs:403        Paciente lista todos los pacientes
+OK  SEG-15   esp:403        obs:403        Paciente consulta auditoría
+OK  SEG-09   esp:400        obs:400        Registro con contraseña de 6 caracteres (ERS exige 12)
+OK  SEG-18   esp:nosniff    obs:nosniff    Cabecera X-Content-Type-Options presente
+OK  FUN-07   esp:200        obs:200        Admin lista usuarios
+OK  FUN-A    esp:200        obs:200        Admin lista pacientes
+OK  FUN-B    esp:200        obs:200        Médico lista exámenes
+OK  FUN-C    esp:200        obs:200        Médico lista pacientes
+
+== RESUMEN ==  Total:18  Aprobados:18  Fallidos:0
+JSON -> pruebas-seguridad/probes-result.json
