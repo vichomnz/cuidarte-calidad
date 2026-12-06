@@ -1,5 +1,5 @@
 # Etapa 1: Construcción
-FROM node:20 AS builder
+FROM node:25 AS builder
 WORKDIR /app
 ARG VITE_API_URL=http://localhost:4445
 COPY package*.json ./
